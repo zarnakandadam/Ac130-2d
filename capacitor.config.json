@@ -1,0 +1,9 @@
+{
+  "appId": "com.orbitgunship.game",
+  "appName": "Orbit Gunship",
+  "webDir": "www",
+  "backgroundColor": "#101614",
+  "server": {
+    "androidScheme": "https"
+  }
+}
